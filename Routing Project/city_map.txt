@@ -1,0 +1,17 @@
+# from to transport distance time cost
+A B bus 5 12 2
+A C walk 2 25 0
+B D metro 3 6 3
+C D bus 4 10 2
+C E walk 3 15 0
+D F metro 4 8 3
+E F bus 6 14 2
+B E walk 5 20 0
+D G bus 7 18 3
+F G walk 2 7 0
+G H metro 3 5 2
+E H bus 8 16 3
+H I walk 4 20 0
+I J bus 5 11 2
+F J metro 6 9 4
+B C walk 1 4 0

@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1777761618 source:d:\nafi faiyaz\routing project\main.cpp
+	"graph.h"
+	<iostream>
+	<iomanip>
+	<limits>
+
+1777761618 source:d:\nafi faiyaz\routing project\algorithms.cpp
+	"graph.h"
+	<queue>
+	<chrono>
+	<algorithm>
+	<iostream>
+	<iomanip>
+	<functional>
+
+1777652907 d:\nafi faiyaz\routing project\graph.h
+	<string>
+	<vector>
+	<unordered_map>
+	<unordered_set>
+	<limits>
+
+1777641342 source:d:\nafi faiyaz\routing project\graph.cpp
+	"graph.h"
+	<fstream>
+	<sstream>
+	<iostream>
+
